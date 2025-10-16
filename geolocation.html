@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>geolocation demo</title>
+</head>
+<body>
+<header>
+<h2>geolocatiom example</h2>
+<button onclick="getlocation()">show location</button>
+<p id="output"></p>
+<script>
+function getlocation()
+{
+navigator.geolocation.getcurrentposition(function(position)
+{
+document.getelementbyid("output").innerhtml="latitude:"+position.coords.latitude+"<br>longitude:"+position.coords.longitude;
+});
+}
+<?
+/script>
+</body>
+</html>

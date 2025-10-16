@@ -1,0 +1,50 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>registration form</title>
+</head>
+<body>
+<h2>user registration form</h2>
+<form action="/submit"method="post">
+<!---name--->
+<label for="user name">name:</label>
+<input type="text"id="user name"name="user name"
+place holder="enter your name required>
+<br><br>
+<!----email--->
+<label for="email">email:</label>
+<input type="email"id="email"name="email"
+place holder="example@gmail.com" required>
+<br><br>
+<!----password--->
+<label for="password">password:</label>
+<input type="password"id="password"name="password"
+minlength="6"required>
+<br><br>
+<!----gender--->
+<label>gender:</label>
+<input type="radio"id="male"name="gender"value="male"
+checked>
+<labelfor="male">Male</label>
+<input type="radio"id="female"name="gender"value="female">
+<labelfor="female">Female</label>
+<br><br>
+<!----skills(checkbox)--->
+<label>skills:</label>
+<input type="chech box"id="html"name="skills"value="HTML">
+<label for="html">HTML</label>
+<input type="chech box"id="css"name="skills"value="CSS">
+<label for="css">CSS</label>
+<input type="chech box"id="JS"name="skills"value="JAVASCRIPT">
+<label for="js">JAVASCRIPT</label>
+<br><br>
+<!----upload file--->
+<label for="resume">upload resume:</label>
+<input type="file"id="resume"name="resume"accept=".pdf,.docx">
+<br><br>
+<!----submit button--->
+<input type="submit"value="Register">
+<input type="reset"value="Clear">
+</form>
+</body>
+</html>

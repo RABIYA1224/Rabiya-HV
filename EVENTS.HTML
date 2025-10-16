@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html>
+<head>
+<title>Event interaction example</title>
+</head>
+<body>
+<h2>Javascript event holders:onclick the onmouseover</h2>
+<button onclick="sayhello()">click me</button>
+<p onmouseover="changecolor(this)">hover over me!</p>
+<script>
+function sayhello()
+{
+alert("hello from javascript!");
+}
+function changecolor(element)
+{
+element.style.color="blue";
+}
+</script>
+</body>
+</html>

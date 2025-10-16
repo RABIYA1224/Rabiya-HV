@@ -1,0 +1,47 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>feedback form</title>
+</head>
+<body>
+<h2>website feedback form</h2>
+<form action="/feedback"method="post">
+<!---name--->
+<label for="name">Full Name:</label>
+<input type="text"id="name"name="name"place holder="your name" required>
+<br><br>
+<!----email---->
+<label for="email">email:</label>
+<input type="email"id="email"name="email"place holder="you@example.com" required>
+<br><br>
+<!----rating(radio button)---->
+<label for=rate our website:</label><br>
+<input type="radio"id="excellent"name="rating"value="excellent">
+<label for="excellent">excellent</label>
+<input type="radio"id="good"name="rating"value="good">
+<label for="good">good</label>
+<input type="radio"id="average"name="rating"value="average">
+<label for="average">average</label>
+<br><br>
+<!----category(dropdown select)---->
+<label for="category">feedback category:</label>
+<select id="category" name="category" required>
+<option value="">---select---</option>
+<option value="design">design</option>
+<option value="content">content</option>
+<option value="usability">usability</option>
+</select>
+<br><br>
+<!---coment(textarea)--->
+<label for="comments">your comments:</label><br>
+<textarea id="comments" name="comments" rows="5"cols="40"place holder="write your feedback here..."></textarea>
+<br><br>   
+<!----submit--->
+<input type="submit"value="submit feedback">
+<input type="reset" value="clear form">
+</form>
+</body>
+</html>
+
+
+
